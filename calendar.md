@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-11-28)
+# Content-Kalender (Stand 2026-11-29)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -51,3 +51,5 @@ Hinweis 26.11.: Vorlauf war bis 21.12. (25 Tage). Abgelaufenen Entwurf 25.11. (K
 Hinweis 27.11.: Vorlauf bis 28.12. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. bewusst frei). Nichts neu gebaut, alle Entwuerfe gegen Checkliste geprueft, keine Aenderungen noetig. Kein Entwurf in der Vergangenheit. Naechster Bedarf: Mi 30.12. Karussell, Do 31.12. Reel (Silvester), Offset 132. Kein Montag: keine Analytics.
 
 Hinweis 28.11.: Vorlauf bis 31.12. (33 Tage). Zwei abgelaufene, nie veroeffentlichte Entwuerfe (Reel 26.11., Karussell 27.11.) auf Do 31.12. bzw. Mi 30.12. verschoben; Event-Hinweis (29.11.) aus Luzides-Caption entfernt. Nichts neu gebaut (Vorlauf weit ueber 14 Tage), keine community-fragen.md vorhanden. Kein Montag: keine Analytics. Naechster Bedarf: Fr 01.01. (Neujahr, evtl. frei), Mo 04.01. Karussell, Mi 06.01. Karussell, Do 07.01. Reel, Offset 132. Metricool-Tipp: updateScheduledPost ohne twitterData senden.
+
+Hinweis 29.11.: Vorlauf bis 31.12. (32 Tage), alle Slots bis dahin belegt, keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Reel 31.12.: Caption-Formulierung geglaettet ("Einatmen: 4 Sekunden. Ausatmen: 6 Sekunden."). Event heute (29.11.) vorbei, kein Entwurf erwaehnt es. Kein Montag: keine Analytics. Naechster Bedarf: Mo 04.01. Karussell, Mi 06.01. Karussell, Do 07.01. Reel, Offset 132 (bei Vorlauf < 14 Tage, ab ca. 21.12.). Entwurf Mo 30.11. 10:30 (Impro) bleibt Entwurf und laeuft morgen ohne Freigabe ab.
