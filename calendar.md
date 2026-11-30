@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-11-29)
+# Content-Kalender (Stand 2026-11-30)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -30,6 +30,8 @@ Letzter Muster-Offset `start`: 126 (naechster: 132)
 ## Learnings
 Stand 23.11. (30 Tage, nur 3 veroeffentlichte Feed-Karussells, kleine Zahlen, noch keine Aussagekraft): Gedankenkarussell 16.11.: Reichweite 84, 2 Speicherungen, 1 Share, 0 Follower, 12 Interaktionen. Nichts ist von Dauer 18.11.: Reichweite 54, 0 Saves/Shares, 8 Interaktionen. Breathwork 22.11.: Reichweite 15 (erst 1 Tag alt), 3 Interaktionen. Tendenz: Persoenlicher Zitat-Haken ("Wer nicht fuehlen will, muss denken") schlug den Abstrakt-Impuls. Mehr Haken in Jens' Stimme, Reels testen (erstes Reel 26.11.). Reels-Daten folgen ab 27.11.
 
+Stand 30.11. (30 Tage, 4 veroeffentlichte Feed-Karussells, 0 Reels veroeffentlicht, Follower 681 -> 683, kleine Zahlen, nur Tendenzen): Nichts ist von Dauer 18.11.: Reichweite 205, 405 Views, 15 Interaktionen, 0 Saves/Shares (Nachlauf, am 23.11. erst 54). Gedankenkarussell 16.11.: Reichweite 99, 241 Views, 14 Interaktionen, 2 Saves, 1 Share (einziger Post mit Saves/Shares). Breathwork+Event 22.11.: Reichweite 49, 133 Views, 6 Interaktionen. Hypnose-Mythen 24.11.: Reichweite 48, 105 Views, 2 Interaktionen, 0 Saves. Follower-Zuwachs je Post: 0. Reels vs. Karussells: noch keine Reel-Daten. Erkenntnisse: (1) Persoenliche/emotionale Haken in Jens' Stimme (Gedankenkarussell, Nichts ist von Dauer) erreichen 2-4x mehr als Mythen-/Event-Posts. (2) Mythos-Liste (Hypnose) und Event-Post performen schwach, Event-CTA nur sparsam. (3) Saves/Shares kommen nur bei Posts mit klarem Zitat-Satz und Mitnehmen-Uebung. (4) Planung: mehr Zitat-/Gefuehls-Haken, Reels testen sobald veroeffentlicht, Mythos-Format seltener.
+
 Naechste Themen-Ideen: Nervensystem/Stress (anderes Layout), Persoenliches (braucht Fotos von Jens), Hypnose-Vorstellung, Impro/Leichtigkeit. Event 29.11. ist danach vorbei: keine Event-CTA mehr, ggf. Erstgespraech.
 Alt-Texte der Entwuerfe vom 18.11.-30.11. am 17.11. ergaenzt.
 
@@ -53,3 +55,5 @@ Hinweis 27.11.: Vorlauf bis 28.12. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin b
 Hinweis 28.11.: Vorlauf bis 31.12. (33 Tage). Zwei abgelaufene, nie veroeffentlichte Entwuerfe (Reel 26.11., Karussell 27.11.) auf Do 31.12. bzw. Mi 30.12. verschoben; Event-Hinweis (29.11.) aus Luzides-Caption entfernt. Nichts neu gebaut (Vorlauf weit ueber 14 Tage), keine community-fragen.md vorhanden. Kein Montag: keine Analytics. Naechster Bedarf: Fr 01.01. (Neujahr, evtl. frei), Mo 04.01. Karussell, Mi 06.01. Karussell, Do 07.01. Reel, Offset 132. Metricool-Tipp: updateScheduledPost ohne twitterData senden.
 
 Hinweis 29.11.: Vorlauf bis 31.12. (32 Tage), alle Slots bis dahin belegt, keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Reel 31.12.: Caption-Formulierung geglaettet ("Einatmen: 4 Sekunden. Ausatmen: 6 Sekunden."). Event heute (29.11.) vorbei, kein Entwurf erwaehnt es. Kein Montag: keine Analytics. Naechster Bedarf: Mo 04.01. Karussell, Mi 06.01. Karussell, Do 07.01. Reel, Offset 132 (bei Vorlauf < 14 Tage, ab ca. 21.12.). Entwurf Mo 30.11. 10:30 (Impro) bleibt Entwurf und laeuft morgen ohne Freigabe ab.
+
+Hinweis 30.11.: Vorlauf bis 31.12. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Alle Entwuerfe gegen Checkliste geprueft, keine Aenderungen noetig. Analytics (Montag) in Learnings. Entwurf Mo 30.11. 10:30 (Impro) laeuft heute ohne Freigabe ab; Do 26.11. Reel wurde nie veroeffentlicht. Naechster Bedarf: Mo 04.01. Karussell, Mi 06.01. Karussell, Do 07.01. Reel, Offset 132 (ab ca. 21.12.). Metricool-Tipp: getScheduledPosts braucht brandId/fromDate/toDate/timezone.
