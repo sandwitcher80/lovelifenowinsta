@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-11-30)
+# Content-Kalender (Stand 2026-12-01)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -57,3 +57,5 @@ Hinweis 28.11.: Vorlauf bis 31.12. (33 Tage). Zwei abgelaufene, nie veroeffentli
 Hinweis 29.11.: Vorlauf bis 31.12. (32 Tage), alle Slots bis dahin belegt, keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Reel 31.12.: Caption-Formulierung geglaettet ("Einatmen: 4 Sekunden. Ausatmen: 6 Sekunden."). Event heute (29.11.) vorbei, kein Entwurf erwaehnt es. Kein Montag: keine Analytics. Naechster Bedarf: Mo 04.01. Karussell, Mi 06.01. Karussell, Do 07.01. Reel, Offset 132 (bei Vorlauf < 14 Tage, ab ca. 21.12.). Entwurf Mo 30.11. 10:30 (Impro) bleibt Entwurf und laeuft morgen ohne Freigabe ab.
 
 Hinweis 30.11.: Vorlauf bis 31.12. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Alle Entwuerfe gegen Checkliste geprueft, keine Aenderungen noetig. Analytics (Montag) in Learnings. Entwurf Mo 30.11. 10:30 (Impro) laeuft heute ohne Freigabe ab; Do 26.11. Reel wurde nie veroeffentlicht. Naechster Bedarf: Mo 04.01. Karussell, Mi 06.01. Karussell, Do 07.01. Reel, Offset 132 (ab ca. 21.12.). Metricool-Tipp: getScheduledPosts braucht brandId/fromDate/toDate/timezone.
+
+Hinweis 01.12.: Vorlauf bis 31.12. (30 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. frei), keine Entwuerfe in der Vergangenheit (Mo 30.11. Impro ist abgelaufen, nicht veroeffentlicht), nichts neu gebaut. Alle Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Kein Montag: keine Analytics. Naechster Bedarf: Mo 04.01. Karussell, Mi 06.01. Karussell, Do 07.01. Reel, Offset 132 (ab ca. 21.12.).
