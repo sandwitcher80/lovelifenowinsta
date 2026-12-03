@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-02)
+# Content-Kalender (Stand 2026-12-03)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -61,3 +61,5 @@ Hinweis 30.11.: Vorlauf bis 31.12. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin b
 Hinweis 01.12.: Vorlauf bis 31.12. (30 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. frei), keine Entwuerfe in der Vergangenheit (Mo 30.11. Impro ist abgelaufen, nicht veroeffentlicht), nichts neu gebaut. Alle Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Kein Montag: keine Analytics. Naechster Bedarf: Mo 04.01. Karussell, Mi 06.01. Karussell, Do 07.01. Reel, Offset 132 (ab ca. 21.12.).
 
 Hinweis 02.12.: Vorlauf bis 31.12. (29 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. frei), nichts neu gebaut. Abgelaufenen Entwurf Mo 30.11. (Impro) auf Mo 04.01. 10:30 verschoben (draft bleibt true). Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft, keine Aenderungen noetig. Kein Montag: keine Analytics. Heute 10:00 laeuft der Schlaf-Entwurf ohne Freigabe ab. Naechster Bedarf: Mi 06.01. Karussell, Do 07.01. Reel, Fr 08.01. Karussell, Offset 132 (ab ca. 21.12.). Hinweis: add_repo-Tool in diesem Lauf nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 03.12.: Vorlauf bis 04.01. (32 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis, Datum), keine Aenderungen noetig. Kein Montag: keine Analytics. Heute 18:00 (Reel Ja-und) und morgen 10:00 (Lampenfieber) laufen ohne Freigabe ab. Naechster Bedarf: Mi 06.01. Karussell, Do 07.01. Reel, Fr 08.01. Karussell, Offset 132 (ab ca. 21.12.).
