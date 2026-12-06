@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-05)
+# Content-Kalender (Stand 2026-12-06)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -11,12 +11,12 @@ Letzter Muster-Offset `start`: 126 (naechster: 132)
 | Mi 16.12. 10:00 | Achtsamkeit, Gefuehl benennen (am 25.11. vom veralteten 23.11. verschoben) | 2026-11-23-achtsamkeit-gefuehl-benennen | Entwurf |
 | Do 31.12. 18:00 | REEL: 30 Sekunden Atme mit mir (gefuehrte Atemuebung 4-6; am 28.11. vom abgelaufenen 26.11. verschoben) | reels/2026-11-26-atme-mit-mir | Entwurf |
 | Mi 23.12. 10:00 | Koerpercheck Stressmodus (am 26.11. vom abgelaufenen 25.11. verschoben, Event-Hinweis entfernt) | 2026-11-25-koerpercheck-stressmodus | Entwurf |
-| Do 03.12. 18:00 | REEL: Ja-und-Mitmachreel (Quelle: Impro-Thema, Allgemeinwissen) | reels/2026-12-03-ja-und-mitmachen | Entwurf |
+| Do 07.01. 18:00 | REEL: Ja-und-Mitmachreel (Quelle: Impro-Thema, Allgemeinwissen) | reels/2026-12-03-ja-und-mitmachen | Entwurf |
 | Do 10.12. 18:00 | REEL: Realitaetscheck luzides Traeumen | reels/2026-12-10-realitaetscheck | Entwurf |
 | Mi 30.12. 10:00 | Luzides Traeumen (am 28.11. vom abgelaufenen 27.11. verschoben, Event-Hinweis entfernt) | 2026-11-27-luzides-traeumen | Entwurf |
 | Mo 04.01. 10:30 | Impro "Ja, und" (am 02.12. vom abgelaufenen 30.11. verschoben) | 2026-11-30-impro-ja-und | Entwurf |
-| Mi 02.12. 10:00 | Schlaf, 3 Abend-Rituale (NV/LB, Checkliste) | 2026-12-02-schlaf-abendritual | Entwurf |
-| Fr 04.12. 10:00 | Lampenfieber, 3 Schritte (Serif, BS/BL, Zoom) | 2026-12-04-lampenfieber | Entwurf |
+| Mi 06.01. 10:00 | Schlaf, 3 Abend-Rituale (NV/LB, Checkliste) | 2026-12-02-schlaf-abendritual | Entwurf |
+| Fr 08.01. 10:00 | Lampenfieber, 3 Schritte (Serif, BS/BL, Zoom) | 2026-12-04-lampenfieber | Entwurf |
 | Mo 07.12. 10:30 | Das andere Boot ist leer (Quelle: Folge 25) | 2026-12-07-das-andere-boot | Entwurf |
 | Mi 09.12. 10:00 | Regenschirm-Geschichte + Gehuebung (Quelle: Folge 42, 35) | 2026-12-09-regenschirm | Entwurf |
 | Mo 14.12. 10:30 | Gut oder schlecht? Spektrum (NV/LB; Quelle: Folge 35) | 2026-12-14-gut-oder-schlecht-spektrum | Entwurf |
@@ -67,3 +67,5 @@ Hinweis 03.12.: Vorlauf bis 04.01. (32 Tage), alle Slots Mo/Mi/Do/Fr bis dahin b
 Hinweis 04.12.: Vorlauf bis 04.01. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, Datum), keine Aenderungen noetig. Kein Montag: keine Analytics. Heute 10:00 (Lampenfieber) laeuft ohne Freigabe ab. Naechster Bedarf: Mi 06.01. Karussell, Do 07.01. Reel, Fr 08.01. Karussell, Offset 132 (ab ca. 21.12.).
 
 Hinweis 05.12.: Vorlauf bis 04.01. (30 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, Datum), keine Aenderungen noetig. Kein Montag: keine Analytics. Naechster Bedarf: Mi 06.01. Karussell, Do 07.01. Reel, Fr 08.01. Karussell, Offset 132 (ab ca. 21.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 06.12.: Drei abgelaufene, nie veroeffentlichte Entwuerfe (Schlaf 02.12., Reel Ja-und 03.12., Lampenfieber 04.12.) auf Mi 06.01., Do 07.01. (Reel), Fr 08.01. verschoben (draft bleibt true). Vorlauf bis 08.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft, keine Aenderungen noetig. Sonntag: keine Analytics. Naechster Bedarf: Mo 11.01. Karussell, Mi 13.01. Karussell, Do 14.01. Reel, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
