@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-06)
+# Content-Kalender (Stand 2026-12-08)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -17,7 +17,7 @@ Letzter Muster-Offset `start`: 126 (naechster: 132)
 | Mo 04.01. 10:30 | Impro "Ja, und" (am 02.12. vom abgelaufenen 30.11. verschoben) | 2026-11-30-impro-ja-und | Entwurf |
 | Mi 06.01. 10:00 | Schlaf, 3 Abend-Rituale (NV/LB, Checkliste) | 2026-12-02-schlaf-abendritual | Entwurf |
 | Fr 08.01. 10:00 | Lampenfieber, 3 Schritte (Serif, BS/BL, Zoom) | 2026-12-04-lampenfieber | Entwurf |
-| Mo 07.12. 10:30 | Das andere Boot ist leer (Quelle: Folge 25) | 2026-12-07-das-andere-boot | Entwurf |
+| Mo 11.01. 10:30 | Das andere Boot ist leer (am 08.12. vom abgelaufenen 07.12. verschoben; Quelle: Folge 25) | 2026-12-07-das-andere-boot | Entwurf |
 | Mi 09.12. 10:00 | Regenschirm-Geschichte + Gehuebung (Quelle: Folge 42, 35) | 2026-12-09-regenschirm | Entwurf |
 | Mo 14.12. 10:30 | Gut oder schlecht? Spektrum (NV/LB; Quelle: Folge 35) | 2026-12-14-gut-oder-schlecht-spektrum | Entwurf |
 | Do 17.12. 18:00 | REEL: Wie fuehlst du dich? Innehalten + Atemuebung (Quelle: Folge 44) | reels/2026-12-17-wie-fuehlst-du-dich | Entwurf |
@@ -69,3 +69,5 @@ Hinweis 04.12.: Vorlauf bis 04.01. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin b
 Hinweis 05.12.: Vorlauf bis 04.01. (30 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, Datum), keine Aenderungen noetig. Kein Montag: keine Analytics. Naechster Bedarf: Mi 06.01. Karussell, Do 07.01. Reel, Fr 08.01. Karussell, Offset 132 (ab ca. 21.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 06.12.: Drei abgelaufene, nie veroeffentlichte Entwuerfe (Schlaf 02.12., Reel Ja-und 03.12., Lampenfieber 04.12.) auf Mi 06.01., Do 07.01. (Reel), Fr 08.01. verschoben (draft bleibt true). Vorlauf bis 08.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft, keine Aenderungen noetig. Sonntag: keine Analytics. Naechster Bedarf: Mo 11.01. Karussell, Mi 13.01. Karussell, Do 14.01. Reel, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 08.12.: Abgelaufenen Entwurf Mo 07.12. (Das andere Boot) auf Mo 11.01. 10:30 verschoben (draft bleibt true). Vorlauf bis 08.01. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Dienstag: keine Analytics. Naechster Bedarf: Mi 13.01. Karussell, Do 14.01. Reel, Fr 15.01. Karussell, Offset 132 (ab ca. 28.12). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
