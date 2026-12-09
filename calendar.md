@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-08)
+# Content-Kalender (Stand 2026-12-09)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -71,3 +71,5 @@ Hinweis 05.12.: Vorlauf bis 04.01. (30 Tage), alle Slots Mo/Mi/Do/Fr bis dahin b
 Hinweis 06.12.: Drei abgelaufene, nie veroeffentlichte Entwuerfe (Schlaf 02.12., Reel Ja-und 03.12., Lampenfieber 04.12.) auf Mi 06.01., Do 07.01. (Reel), Fr 08.01. verschoben (draft bleibt true). Vorlauf bis 08.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft, keine Aenderungen noetig. Sonntag: keine Analytics. Naechster Bedarf: Mo 11.01. Karussell, Mi 13.01. Karussell, Do 14.01. Reel, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 08.12.: Abgelaufenen Entwurf Mo 07.12. (Das andere Boot) auf Mo 11.01. 10:30 verschoben (draft bleibt true). Vorlauf bis 08.01. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Dienstag: keine Analytics. Naechster Bedarf: Mi 13.01. Karussell, Do 14.01. Reel, Fr 15.01. Karussell, Offset 132 (ab ca. 28.12). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 09.12.: Vorlauf bis 11.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit (Mi 09.12. 10:00 Regenschirm laeuft heute ohne Freigabe ab), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Mittwoch: keine Analytics. Naechster Bedarf: Mi 13.01. Karussell, Do 14.01. Reel, Fr 15.01. Karussell, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
