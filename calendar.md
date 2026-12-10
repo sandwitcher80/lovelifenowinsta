@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-09)
+# Content-Kalender (Stand 2026-12-10)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -18,7 +18,7 @@ Letzter Muster-Offset `start`: 126 (naechster: 132)
 | Mi 06.01. 10:00 | Schlaf, 3 Abend-Rituale (NV/LB, Checkliste) | 2026-12-02-schlaf-abendritual | Entwurf |
 | Fr 08.01. 10:00 | Lampenfieber, 3 Schritte (Serif, BS/BL, Zoom) | 2026-12-04-lampenfieber | Entwurf |
 | Mo 11.01. 10:30 | Das andere Boot ist leer (am 08.12. vom abgelaufenen 07.12. verschoben; Quelle: Folge 25) | 2026-12-07-das-andere-boot | Entwurf |
-| Mi 09.12. 10:00 | Regenschirm-Geschichte + Gehuebung (Quelle: Folge 42, 35) | 2026-12-09-regenschirm | Entwurf |
+| Mi 13.01. 10:00 | Regenschirm-Geschichte + Gehuebung (am 10.12. vom abgelaufenen 09.12. verschoben; Quelle: Folge 42, 35) | 2026-12-09-regenschirm | Entwurf |
 | Mo 14.12. 10:30 | Gut oder schlecht? Spektrum (NV/LB; Quelle: Folge 35) | 2026-12-14-gut-oder-schlecht-spektrum | Entwurf |
 | Do 17.12. 18:00 | REEL: Wie fuehlst du dich? Innehalten + Atemuebung (Quelle: Folge 44) | reels/2026-12-17-wie-fuehlst-du-dich | Entwurf |
 | Fr 11.12. 10:00 | Getriggert? Nicht wieder bei null (BS/BL, Serif, Zoom; Quelle: Folge 25, Kerngedanke Trigger) | 2026-12-11-getriggert-nicht-bei-null | Entwurf |
@@ -73,3 +73,5 @@ Hinweis 06.12.: Drei abgelaufene, nie veroeffentlichte Entwuerfe (Schlaf 02.12.,
 Hinweis 08.12.: Abgelaufenen Entwurf Mo 07.12. (Das andere Boot) auf Mo 11.01. 10:30 verschoben (draft bleibt true). Vorlauf bis 08.01. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Dienstag: keine Analytics. Naechster Bedarf: Mi 13.01. Karussell, Do 14.01. Reel, Fr 15.01. Karussell, Offset 132 (ab ca. 28.12). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 09.12.: Vorlauf bis 11.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit (Mi 09.12. 10:00 Regenschirm laeuft heute ohne Freigabe ab), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Mittwoch: keine Analytics. Naechster Bedarf: Mi 13.01. Karussell, Do 14.01. Reel, Fr 15.01. Karussell, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 10.12.: Abgelaufenen Entwurf Mi 09.12. (Regenschirm) auf Mi 13.01. 10:00 verschoben (draft bleibt true), Caption um "Folge @jens.lovelifenow" ergaenzt. Vorlauf bis 13.01. (34 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine weiteren Aenderungen noetig. Donnerstag: keine Analytics. Heute 18:00 laeuft das Reel (Realitaetscheck) ohne Freigabe ab, morgen 10:00 Getriggert. Naechster Bedarf: Do 14.01. Reel, Fr 15.01. Karussell, Mo 18.01. Karussell, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
