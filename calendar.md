@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-10)
+# Content-Kalender (Stand 2026-12-11)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -75,3 +75,5 @@ Hinweis 08.12.: Abgelaufenen Entwurf Mo 07.12. (Das andere Boot) auf Mo 11.01. 1
 Hinweis 09.12.: Vorlauf bis 11.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit (Mi 09.12. 10:00 Regenschirm laeuft heute ohne Freigabe ab), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Mittwoch: keine Analytics. Naechster Bedarf: Mi 13.01. Karussell, Do 14.01. Reel, Fr 15.01. Karussell, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 10.12.: Abgelaufenen Entwurf Mi 09.12. (Regenschirm) auf Mi 13.01. 10:00 verschoben (draft bleibt true), Caption um "Folge @jens.lovelifenow" ergaenzt. Vorlauf bis 13.01. (34 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine weiteren Aenderungen noetig. Donnerstag: keine Analytics. Heute 18:00 laeuft das Reel (Realitaetscheck) ohne Freigabe ab, morgen 10:00 Getriggert. Naechster Bedarf: Do 14.01. Reel, Fr 15.01. Karussell, Mo 18.01. Karussell, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 11.12.: Vorlauf bis 13.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Freitag: keine Analytics. Heute 10:00 laeuft der Entwurf Getriggert ohne Freigabe ab. Naechster Bedarf: Do 14.01. Reel, Fr 15.01. Karussell, Mo 18.01. Karussell, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
