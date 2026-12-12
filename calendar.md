@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-11)
+# Content-Kalender (Stand 2026-12-12)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -12,7 +12,7 @@ Letzter Muster-Offset `start`: 126 (naechster: 132)
 | Do 31.12. 18:00 | REEL: 30 Sekunden Atme mit mir (gefuehrte Atemuebung 4-6; am 28.11. vom abgelaufenen 26.11. verschoben) | reels/2026-11-26-atme-mit-mir | Entwurf |
 | Mi 23.12. 10:00 | Koerpercheck Stressmodus (am 26.11. vom abgelaufenen 25.11. verschoben, Event-Hinweis entfernt) | 2026-11-25-koerpercheck-stressmodus | Entwurf |
 | Do 07.01. 18:00 | REEL: Ja-und-Mitmachreel (Quelle: Impro-Thema, Allgemeinwissen) | reels/2026-12-03-ja-und-mitmachen | Entwurf |
-| Do 10.12. 18:00 | REEL: Realitaetscheck luzides Traeumen | reels/2026-12-10-realitaetscheck | Entwurf |
+| Do 14.01. 18:00 | REEL: Realitaetscheck luzides Traeumen (am 12.12. vom abgelaufenen 10.12. verschoben) | reels/2026-12-10-realitaetscheck | Entwurf |
 | Mi 30.12. 10:00 | Luzides Traeumen (am 28.11. vom abgelaufenen 27.11. verschoben, Event-Hinweis entfernt) | 2026-11-27-luzides-traeumen | Entwurf |
 | Mo 04.01. 10:30 | Impro "Ja, und" (am 02.12. vom abgelaufenen 30.11. verschoben) | 2026-11-30-impro-ja-und | Entwurf |
 | Mi 06.01. 10:00 | Schlaf, 3 Abend-Rituale (NV/LB, Checkliste) | 2026-12-02-schlaf-abendritual | Entwurf |
@@ -21,7 +21,7 @@ Letzter Muster-Offset `start`: 126 (naechster: 132)
 | Mi 13.01. 10:00 | Regenschirm-Geschichte + Gehuebung (am 10.12. vom abgelaufenen 09.12. verschoben; Quelle: Folge 42, 35) | 2026-12-09-regenschirm | Entwurf |
 | Mo 14.12. 10:30 | Gut oder schlecht? Spektrum (NV/LB; Quelle: Folge 35) | 2026-12-14-gut-oder-schlecht-spektrum | Entwurf |
 | Do 17.12. 18:00 | REEL: Wie fuehlst du dich? Innehalten + Atemuebung (Quelle: Folge 44) | reels/2026-12-17-wie-fuehlst-du-dich | Entwurf |
-| Fr 11.12. 10:00 | Getriggert? Nicht wieder bei null (BS/BL, Serif, Zoom; Quelle: Folge 25, Kerngedanke Trigger) | 2026-12-11-getriggert-nicht-bei-null | Entwurf |
+| Fr 15.01. 10:00 | Getriggert? Nicht wieder bei null (am 12.12. vom abgelaufenen 11.12. verschoben) (BS/BL, Serif, Zoom; Quelle: Folge 25, Kerngedanke Trigger) | 2026-12-11-getriggert-nicht-bei-null | Entwurf |
 | Fr 18.12. 10:00 | Breathwork-Basics, 3 Dinge vor der ersten Session (BL/BS; Quelle: Folge 37 laut Themenbank + Allgemeinwissen) | 2026-12-18-breathwork-basics | Entwurf |
 | Mo 21.12. 10:30 | Jahresende: Was darf bleiben, was gehen? (NV/LB, Serif, Zoom; Quelle: Folge 40/51 Themenbank + Folge 35 Kerngedanke) | 2026-12-21-jahresende-rueckblick | Entwurf |
 | Do 24.12. 18:00 | REEL: Eine Minute nur fuer dich (ruhig, 4/6-Atmung; Quelle: Folge 35 Koerpergefuehl-Basisuebung) | reels/2026-12-24-eine-minute-ankommen | Entwurf |
@@ -77,3 +77,5 @@ Hinweis 09.12.: Vorlauf bis 11.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin b
 Hinweis 10.12.: Abgelaufenen Entwurf Mi 09.12. (Regenschirm) auf Mi 13.01. 10:00 verschoben (draft bleibt true), Caption um "Folge @jens.lovelifenow" ergaenzt. Vorlauf bis 13.01. (34 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine weiteren Aenderungen noetig. Donnerstag: keine Analytics. Heute 18:00 laeuft das Reel (Realitaetscheck) ohne Freigabe ab, morgen 10:00 Getriggert. Naechster Bedarf: Do 14.01. Reel, Fr 15.01. Karussell, Mo 18.01. Karussell, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 11.12.: Vorlauf bis 13.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Freitag: keine Analytics. Heute 10:00 laeuft der Entwurf Getriggert ohne Freigabe ab. Naechster Bedarf: Do 14.01. Reel, Fr 15.01. Karussell, Mo 18.01. Karussell, Offset 132 (ab ca. 28.12.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 12.12.: Zwei abgelaufene, nie veroeffentlichte Entwuerfe (Reel Realitaetscheck 10.12., Getriggert 11.12.) auf Do 14.01. 18:00 bzw. Fr 15.01. 10:00 verschoben (draft bleibt true). Vorlauf bis 15.01. (34 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine weiteren Aenderungen noetig. Samstag: keine Analytics. Naechster Bedarf: Mo 18.01. Karussell, Mi 20.01. Karussell, Do 21.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
