@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-14)
+# Content-Kalender (Stand 2026-12-15)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -19,7 +19,7 @@ Letzter Muster-Offset `start`: 126 (naechster: 132)
 | Fr 08.01. 10:00 | Lampenfieber, 3 Schritte (Serif, BS/BL, Zoom) | 2026-12-04-lampenfieber | Entwurf |
 | Mo 11.01. 10:30 | Das andere Boot ist leer (am 08.12. vom abgelaufenen 07.12. verschoben; Quelle: Folge 25) | 2026-12-07-das-andere-boot | Entwurf |
 | Mi 13.01. 10:00 | Regenschirm-Geschichte + Gehuebung (am 10.12. vom abgelaufenen 09.12. verschoben; Quelle: Folge 42, 35) | 2026-12-09-regenschirm | Entwurf |
-| Mo 14.12. 10:30 | Gut oder schlecht? Spektrum (NV/LB; Quelle: Folge 35) | 2026-12-14-gut-oder-schlecht-spektrum | Entwurf |
+| Mo 18.01. 10:30 | Gut oder schlecht? Spektrum (am 15.12. vom abgelaufenen 14.12. verschoben; NV/LB; Quelle: Folge 35) | 2026-12-14-gut-oder-schlecht-spektrum | Entwurf |
 | Do 17.12. 18:00 | REEL: Wie fuehlst du dich? Innehalten + Atemuebung (Quelle: Folge 44) | reels/2026-12-17-wie-fuehlst-du-dich | Entwurf |
 | Fr 15.01. 10:00 | Getriggert? Nicht wieder bei null (am 12.12. vom abgelaufenen 11.12. verschoben) (BS/BL, Serif, Zoom; Quelle: Folge 25, Kerngedanke Trigger) | 2026-12-11-getriggert-nicht-bei-null | Entwurf |
 | Fr 18.12. 10:00 | Breathwork-Basics, 3 Dinge vor der ersten Session (BL/BS; Quelle: Folge 37 laut Themenbank + Allgemeinwissen) | 2026-12-18-breathwork-basics | Entwurf |
@@ -85,3 +85,5 @@ Hinweis 12.12.: Zwei abgelaufene, nie veroeffentlichte Entwuerfe (Reel Realitaet
 Hinweis 13.12.: Vorlauf bis 15.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis, Datum), keine Aenderungen noetig. Sonntag: keine Analytics. Naechster Bedarf: Mo 18.01. Karussell, Mi 20.01. Karussell, Do 21.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 14.12.: Vorlauf bis 15.01. (32 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, kein Event-Hinweis), keine Aenderungen noetig. Montag: Analytics in Learnings. Heute 10:30 laeuft Gut-oder-schlecht ohne Freigabe ab. Naechster Bedarf: Mo 18.01. Karussell, Mi 20.01. Karussell, Do 21.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 15.12.: Abgelaufenen Entwurf Mo 14.12. (Gut oder schlecht) auf Mo 18.01. 10:30 verschoben (draft bleibt true). Vorlauf bis 18.01. (34 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 7-8 Hashtags, Alt-Texte, Datum), keine weiteren Aenderungen noetig. Dienstag: keine Analytics. Heute keine Veroeffentlichung; morgen 10:00 (Achtsamkeit) laeuft ohne Freigabe ab. Naechster Bedarf: Mi 20.01. Karussell, Do 21.01. Reel, Fr 22.01. Karussell, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
