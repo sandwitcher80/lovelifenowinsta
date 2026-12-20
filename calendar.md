@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-19)
+# Content-Kalender (Stand 2026-12-20)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -95,3 +95,5 @@ Hinweis 17.12.: Abgelaufenen Entwurf Mi 16.12. (Achtsamkeit) auf Mi 20.01. 10:00
 Hinweis 18.12.: Abgelaufenen Reel-Entwurf Do 17.12. (Wie fuehlst du dich) auf Do 21.01. 18:00 verschoben (draft bleibt true). Vorlauf bis 21.01. (34 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage (18.12.-01.01.) gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 8 Hashtags, Alt-Texte, Gesundheitshinweis), keine Aenderungen noetig. Freitag: keine Analytics. Heute 10:00 laeuft Breathwork-Basics ohne Freigabe ab. Naechster Bedarf: Fr 22.01. Karussell, Mo 25.01. Karussell, Mi 27.01. Karussell, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 19.12.: Abgelaufenen Entwurf Fr 18.12. (Breathwork-Basics) auf Fr 22.01. 10:00 verschoben (draft bleibt true). Vorlauf bis 22.01. (34 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), nichts neu gebaut. Entwuerfe der naechsten 14 Tage (19.12.-02.01.) gegen Checkliste geprueft (Alt-Texte vorhanden, Hashtags, CTA), keine Aenderungen noetig. Samstag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 20.12.: Vorlauf bis 22.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage (21.12.-03.01.) gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 8 Hashtags, Alt-Texte, Gesundheitshinweis bei Atem-Reels, kein Event-Hinweis), keine Aenderungen noetig. Sonntag: keine Analytics. Morgen 10:30 (Jahresende) laeuft ohne Freigabe ab. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont (detached HEAD auf origin/main).
