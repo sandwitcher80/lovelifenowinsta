@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-21)
+# Content-Kalender (Stand 2026-12-22)
 
 Letzter Muster-Offset `start`: 126 (naechster: 132)
 
@@ -23,7 +23,7 @@ Letzter Muster-Offset `start`: 126 (naechster: 132)
 | Do 21.01. 18:00 | REEL: Wie fuehlst du dich? Innehalten + Atemuebung (am 18.12. vom abgelaufenen 17.12. verschoben; Quelle: Folge 44) | reels/2026-12-17-wie-fuehlst-du-dich | Entwurf |
 | Fr 15.01. 10:00 | Getriggert? Nicht wieder bei null (am 12.12. vom abgelaufenen 11.12. verschoben) (BS/BL, Serif, Zoom; Quelle: Folge 25, Kerngedanke Trigger) | 2026-12-11-getriggert-nicht-bei-null | Entwurf |
 | Fr 22.01. 10:00 | Breathwork-Basics, 3 Dinge vor der ersten Session (am 19.12. vom abgelaufenen 18.12. verschoben; BL/BS; Quelle: Folge 37 laut Themenbank + Allgemeinwissen) | 2026-12-18-breathwork-basics | Entwurf |
-| Mo 21.12. 10:30 | Jahresende: Was darf bleiben, was gehen? (NV/LB, Serif, Zoom; Quelle: Folge 40/51 Themenbank + Folge 35 Kerngedanke) | 2026-12-21-jahresende-rueckblick | Entwurf |
+| Fr 01.01. 10:00 | Jahresende: Was darf bleiben, was gehen? (am 22.12. vom abgelaufenen 21.12. auf Neujahr verschoben, passt saisonal) (NV/LB, Serif, Zoom; Quelle: Folge 40/51 Themenbank + Folge 35 Kerngedanke) | 2026-12-21-jahresende-rueckblick | Entwurf |
 | Do 24.12. 18:00 | REEL: Eine Minute nur fuer dich (ruhig, 4/6-Atmung; Quelle: Folge 35 Koerpergefuehl-Basisuebung) | reels/2026-12-24-eine-minute-ankommen | Entwurf |
 | Mo 28.12. 10:30 | Mythos/Fakt: Gefuehle in den Griff kriegen? (BS/BL; Quelle: Folge 13 Emotionen, Themenbank) | 2026-12-28-gefuehle-mythos-fakt | Entwurf |
 
@@ -101,3 +101,5 @@ Hinweis 19.12.: Abgelaufenen Entwurf Fr 18.12. (Breathwork-Basics) auf Fr 22.01.
 Hinweis 20.12.: Vorlauf bis 22.01. (33 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage (21.12.-03.01.) gegen Checkliste geprueft (Haken, Kommentarfrage, Speichern/Teilen-CTA, 8 Hashtags, Alt-Texte, Gesundheitshinweis bei Atem-Reels, kein Event-Hinweis), keine Aenderungen noetig. Sonntag: keine Analytics. Morgen 10:30 (Jahresende) laeuft ohne Freigabe ab. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont (detached HEAD auf origin/main).
 
 Hinweis 21.12.: Vorlauf bis 11.01. im Abfragefenster (21 Tage), Kalender zeigt Entwuerfe bis 22.01.; alle Slots Mo/Mi/Do/Fr belegt (Fr 25.12. und Fr 01.01. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Entwuerfe der naechsten 14 Tage (21.12.-04.01.) gegen Checkliste geprueft (8 Hashtags, Kommentarfrage, Speichern/Teilen-CTA, Alt-Texte je Slide, kein Podcast-Hinweis), keine Aenderungen noetig. Montag: Analytics in Learnings. Heute 10:30 laeuft Jahresende ohne Freigabe ab. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 22.12.: Abgelaufenen Entwurf Mo 21.12. (Jahresende) auf Fr 01.01. 10:00 verschoben (draft bleibt true; Neujahr passt zum Text "zwischen den Jahren", Fr 25.12. bleibt frei). Vorlauf bis 22.01. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt, nichts neu gebaut. Entwuerfe der naechsten 14 Tage (22.12.-05.01.) gegen Checkliste geprueft (8 Hashtags, Kommentarfrage, Speichern/Teilen-CTA, Alt-Texte je Slide, kein Podcast-Hinweis), keine weiteren Aenderungen noetig. Dienstag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
