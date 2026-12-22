@@ -27,7 +27,7 @@ Immer mind. 14 Tage Vorlauf als Entwurf in Metricool (Brand 8126656, Instagram, 
 5. Kein Kauderwelsch, keine Tippfehler in Hashtags, Umlaute korrekt, Datumsangaben stimmen (Event: Breathwork Session "Weck deine Energie", So 29.11.2026 11:00, Improtheater Mannheim).
 6. Alt-Text pro Slide (mediaAltText) mit dem Slide-Text setzen (Barrierefreiheit + Suche).
 7. Ersten Kommentar (firstCommentText) fuer zusaetzliche Hashtags/Frage nutzen, wenn sinnvoll.
-8. Nie draft:false setzen, ausser Jens gibt ausdruecklich frei.
+8. FREIGABE-REGEL (geaendert 22.12.2026): Jens hat ausdruecklich verlangt, dass alles ohne Einzelfreigabe veroeffentlicht wird. Neue Beitraege direkt mit draft:false und autoPublish:true anlegen; bestehende Beitraege bei Optimierung auf draft:false lassen. Vorher galt: Nie draft:false ohne Freigabe.
 
 ## Lernschleife
 Montags: Metricool-Analytics der letzten 7/30 Tage ziehen (Reichweite, Saves, Shares, Follower-Zuwachs je Post). Gewinner-Hooks/Layouts/Themen in calendar.md unter "Learnings" festhalten und die Planung danach ausrichten (mehr von dem, was gespeichert/geteilt wird).
