@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-22)
+# Content-Kalender (Stand 2026-12-23)
 
 **FREIGABE (Jens, 22.12.2026, ausdruecklich): Alle Beitraege werden OHNE weitere Freigabe veroeffentlicht (draft:false, autoPublish:true). Am 22.12. wurden alle 18 Metricool-Beitraege von 23.12. bis 22.01. auf draft:false gesetzt. Neue Beitraege ab sofort direkt als draft:false anlegen.**
 
@@ -107,3 +107,5 @@ Hinweis 21.12.: Vorlauf bis 11.01. im Abfragefenster (21 Tage), Kalender zeigt E
 Hinweis 22.12.: Abgelaufenen Entwurf Mo 21.12. (Jahresende) auf Fr 01.01. 10:00 verschoben (draft bleibt true; Neujahr passt zum Text "zwischen den Jahren", Fr 25.12. bleibt frei). Vorlauf bis 22.01. (31 Tage), alle Slots Mo/Mi/Do/Fr bis dahin belegt, nichts neu gebaut. Entwuerfe der naechsten 14 Tage (22.12.-05.01.) gegen Checkliste geprueft (8 Hashtags, Kommentarfrage, Speichern/Teilen-CTA, Alt-Texte je Slide, kein Podcast-Hinweis), keine weiteren Aenderungen noetig. Dienstag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 22.12. (Nachtrag): Jens: "Ja ich will das garnicht freigeben, poste das einfach". Alle 18 geplanten Beitraege (Mi 23.12. bis Fr 22.01.) auf draft:false gesetzt, Termine/Medien unveraendert, erster Post Mi 23.12. 10:00 (Koerpercheck), Do 24.12. 18:00 Reel. Neue Beitraege kuenftig direkt als draft:false.
+
+Hinweis 23.12.: Vorlauf bis 22.01. laut Kalender (im Abfragefenster 23.12.-13.01. 12 Beitraege, alle Slots Mo/Mi/Do/Fr belegt, Fr 25.12. bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Beitraege 23.12.-06.01. gegen Checkliste geprueft (8 Hashtags, Kommentarfrage, Speichern/Teilen-CTA, Alt-Text je Medium, kein Podcast-Hinweis, kein Event-Hinweis), keine Aenderungen noetig. Alle 12 Beitraege stehen in Metricool auf draft:false/autoPublish:true (Stand der Freigabe-Regel vom 22.12.); der Lauf hat daran nichts geaendert. Mittwoch: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
