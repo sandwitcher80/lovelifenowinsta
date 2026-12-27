@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-26)
+# Content-Kalender (Stand 2026-12-27)
 
 **FREIGABE (Jens, 22.12.2026, ausdruecklich): Alle Beitraege werden OHNE weitere Freigabe veroeffentlicht (draft:false, autoPublish:true). Am 22.12. wurden alle 18 Metricool-Beitraege von 23.12. bis 22.01. auf draft:false gesetzt. Neue Beitraege ab sofort direkt als draft:false anlegen.**
 
@@ -115,3 +115,5 @@ Hinweis 24.12.: Vorlauf bis 22.01. laut Kalender (im Abfragefenster 24.12.-14.01
 Hinweis 25.12.: Vorlauf bis 22.01. (28 Tage; 12 Beitraege 28.12.-15.01. + 4 bis 22.01.), alle Slots Mo/Mi/Do/Fr belegt, Fr 25.12. bewusst frei, keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Beitraege 28.12.-08.01. gegen Checkliste geprueft (8 Hashtags, Kommentarfrage, Speichern/Teilen-CTA, Alt-Text je Medium, kein Podcast-Hinweis), keine Aenderungen noetig; alle draft:false/autoPublish:true (Freigabe-Regel 22.12.). Freitag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 26.12.: Vorlauf bis 22.01. laut Kalender (im Abfragefenster 26.12.-16.01. 12 Beitraege, alle Slots Mo/Mi/Do/Fr belegt, Fr 25.12. war bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Beitraege 28.12.-15.01. maschinell geprueft (8 Hashtags, Alt-Text je Medium, Speichern/Teilen-CTA, kein Podcast-/Event-Hinweis), keine Aenderungen noetig; alle draft:false/autoPublish:true (Freigabe-Regel 22.12.). Samstag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 27.12.: Vorlauf bis 22.01. laut Kalender (26 Tage; im Abfragefenster 27.12.-17.01. 12 Beitraege, alle Slots Mo/Mi/Do/Fr belegt), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Maschinell geprueft (8 Hashtags, Alt-Text je Medium, kein Podcast-Hinweis), keine Aenderungen noetig; alle draft:false/autoPublish:true (Freigabe-Regel 22.12.). Sonntag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.).
