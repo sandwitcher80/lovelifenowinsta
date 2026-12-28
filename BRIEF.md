@@ -46,3 +46,7 @@ Achtung: Das sind Accounts, die ein Produkt verkaufen; Zahlen (37k Follower, 55 
 6. Reels ohne Video-KI: Text-/Grafik-Reels per Code gerendert (tools/reel.py), kein Credit-Verbrauch. Hook in den ersten 2 Sekunden, Watch-Through durch Mitmach-Format (z. B. gefuehrte Atemuebung), Ende mit "Speichern fuer spaeter".
 7. Content-Multiplikator: 1 Idee -> Karussell + Reel + Zitat-Kachel + Story. Jede Idee mindestens als Karussell UND Reel denken (Reel zeitversetzt 1-2 Wochen spaeter).
 8. Titelbild/Cover jedes Reels = Hook als Text, damit das Profilraster einheitlich aussieht.
+
+
+## Satz-Karussell (Jens, 28.12.2026)
+Format nach Vorbild-Screenshot: Cover mit Listenversprechen ("8 Saetze ..."), je Slide ein Satz, Gegensatz-Saetze, Meme-/Humor-Potenzial erlaubt, Teilen-CTA. Layout: `python3 tools/satz.py specs/<name>.json`. Eigene Illustration (Ziege), keine Fremdbilder kopieren. Jens: Content wirkt weichgespuelt, mehr Haltung, Humor, klare Saetze. Alle 2-3 Wochen als Wechsel einsetzen.

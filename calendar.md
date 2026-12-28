@@ -2,7 +2,7 @@
 
 **FREIGABE (Jens, 22.12.2026, ausdruecklich): Alle Beitraege werden OHNE weitere Freigabe veroeffentlicht (draft:false, autoPublish:true). Am 22.12. wurden alle 18 Metricool-Beitraege von 23.12. bis 22.01. auf draft:false gesetzt. Neue Beitraege ab sofort direkt als draft:false anlegen.**
 
-Letzter Muster-Offset `start`: 126 (naechster: 132)
+Letzter Muster-Offset `start`: 132 (naechster: 138)
 
 | Datum | Thema | Ordner | Status |
 |---|---|---|---|
@@ -27,6 +27,7 @@ Letzter Muster-Offset `start`: 126 (naechster: 132)
 | Fr 22.01. 10:00 | Breathwork-Basics, 3 Dinge vor der ersten Session (am 19.12. vom abgelaufenen 18.12. verschoben; BL/BS; Quelle: Folge 37 laut Themenbank + Allgemeinwissen) | 2026-12-18-breathwork-basics | Entwurf |
 | Fr 01.01. 10:00 | Jahresende: Was darf bleiben, was gehen? (am 22.12. vom abgelaufenen 21.12. auf Neujahr verschoben, passt saisonal) (NV/LB, Serif, Zoom; Quelle: Folge 40/51 Themenbank + Folge 35 Kerngedanke) | 2026-12-21-jahresende-rueckblick | Entwurf |
 | Do 24.12. 18:00 | REEL: Eine Minute nur fuer dich (ruhig, 4/6-Atmung; Quelle: Folge 35 Koerpergefuehl-Basisuebung) | reels/2026-12-24-eine-minute-ankommen | Entwurf |
+| Do 31.12. 10:00 | NEU Satz-Karussell: 8 Saetze fuers neue Jahr, Ziegen-Illustration (tools/satz.py; Vorbild-Format von Jens 28.12.; Allgemeinwissen/eigene Saetze, bewusst lockerer Ton) | 2026-12-31-neujahr-saetze | Entwurf (draft:true, wartet auf Jens' Blick) |
 | Mo 28.12. 10:30 | Mythos/Fakt: Gefuehle in den Griff kriegen? (BS/BL; Quelle: Folge 13 Emotionen, Themenbank) | 2026-12-28-gefuehle-mythos-fakt | Entwurf |
 
 ## Learnings
@@ -117,3 +118,5 @@ Hinweis 25.12.: Vorlauf bis 22.01. (28 Tage; 12 Beitraege 28.12.-15.01. + 4 bis 
 Hinweis 26.12.: Vorlauf bis 22.01. laut Kalender (im Abfragefenster 26.12.-16.01. 12 Beitraege, alle Slots Mo/Mi/Do/Fr belegt, Fr 25.12. war bewusst frei), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Beitraege 28.12.-15.01. maschinell geprueft (8 Hashtags, Alt-Text je Medium, Speichern/Teilen-CTA, kein Podcast-/Event-Hinweis), keine Aenderungen noetig; alle draft:false/autoPublish:true (Freigabe-Regel 22.12.). Samstag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 27.12.: Vorlauf bis 22.01. laut Kalender (26 Tage; im Abfragefenster 27.12.-17.01. 12 Beitraege, alle Slots Mo/Mi/Do/Fr belegt), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Maschinell geprueft (8 Hashtags, Alt-Text je Medium, kein Podcast-Hinweis), keine Aenderungen noetig; alle draft:false/autoPublish:true (Freigabe-Regel 22.12.). Sonntag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 132 (ab ca. 04.01.).
+
+Hinweis 28.12.: Jens will Abwechslung und weniger weichgespuelten Content (Satz-Karussell nach Vorbild-Screenshot, Thema Neujahr, Symbol Ziege = Jahr der Ziege 2027). Neues Layout tools/satz.py (Spec specs/2026-12-31-neujahr-saetze.json, Offset 132). Extra-Post Do 31.12. 10:00 als Entwurf. Ton kuenftig oefter frech/memig, mehr Haltung statt Wohlfuehl-Floskeln.
