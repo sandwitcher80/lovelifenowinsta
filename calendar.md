@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-28)
+# Content-Kalender (Stand 2026-12-29)
 
 **FREIGABE (Jens, 22.12.2026, ausdruecklich): Alle Beitraege werden OHNE weitere Freigabe veroeffentlicht (draft:false, autoPublish:true). Am 22.12. wurden alle 18 Metricool-Beitraege von 23.12. bis 22.01. auf draft:false gesetzt. Neue Beitraege ab sofort direkt als draft:false anlegen.**
 
@@ -124,3 +124,5 @@ Hinweis 27.12.: Vorlauf bis 22.01. laut Kalender (26 Tage; im Abfragefenster 27.
 Hinweis 28.12.: Jens will Abwechslung und weniger weichgespuelten Content (Satz-Karussell nach Vorbild-Screenshot, Thema Neujahr, Symbol Ziege = Jahr der Ziege 2027). Neues Layout tools/satz.py (Spec specs/2026-12-31-neujahr-saetze.json, Offset 132). Extra-Post Do 31.12. 10:00 als Entwurf. Ton kuenftig oefter frech/memig, mehr Haltung statt Wohlfuehl-Floskeln.
 
 Hinweis 28.12. (Lauf): Abfragefenster 28.12.-18.01.: 14 Beitraege, alle Slots Mo/Mi/Do/Fr belegt, Vorlauf laut Kalender bis 22.01. (25 Tage), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. 13 Beitraege draft:false/autoPublish:true (Freigabe-Regel 22.12.), maschinell geprueft (8 Hashtags, Alt-Text je Medium, Kommentarfrage), keine Aenderungen noetig. Einziger Entwurf (draft:true): Satz-Karussell Do 31.12. 10:00 (Ziege), wartet auf Jens' Blick; wird als Entwurf nicht veroeffentlicht. Montag: Analytics in Learnings. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 138 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
+
+Hinweis 29.12.: Abfragefenster 29.12.-19.01.: 13 Beitraege, alle Slots Mo/Mi/Do/Fr belegt, Vorlauf laut Kalender bis 22.01. (24 Tage), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Beitraege bis 12.01. maschinell geprueft (8 Hashtags, Alt-Text je Medium, Kommentarfrage, Speichern/Teilen-CTA, kein Podcast-Hinweis), keine Aenderungen noetig. 12 Beitraege draft:false/autoPublish:true; einziger Entwurf bleibt das Satz-Karussell Do 31.12. 10:00 (draft:true, laeuft ohne Freigabe ab). Dienstag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 138 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
