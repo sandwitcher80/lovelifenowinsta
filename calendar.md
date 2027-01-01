@@ -1,4 +1,4 @@
-# Content-Kalender (Stand 2026-12-30)
+# Content-Kalender (Stand 2027-01-01)
 
 **FREIGABE (Jens, 22.12.2026, ausdruecklich): Alle Beitraege werden OHNE weitere Freigabe veroeffentlicht (draft:false, autoPublish:true). Am 22.12. wurden alle 18 Metricool-Beitraege von 23.12. bis 22.01. auf draft:false gesetzt. Neue Beitraege ab sofort direkt als draft:false anlegen.**
 
@@ -130,3 +130,5 @@ Hinweis 29.12.: Abfragefenster 29.12.-19.01.: 13 Beitraege, alle Slots Mo/Mi/Do/
 Hinweis 30.12.: Abfragefenster 30.12.-21.01.: 15 Beitraege, alle Slots Mo/Mi/Do/Fr belegt, Vorlauf laut Kalender bis 22.01. (23 Tage), keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Beitraege bis 13.01. maschinell geprueft (8 Hashtags, Alt-Text je Medium, Kommentarfrage, kein Podcast-/Event-Hinweis), keine Aenderungen noetig. 14 Beitraege draft:false/autoPublish:true; einziger Entwurf bleibt das Satz-Karussell Do 31.12. 10:00 (draft:true, laeuft ohne Freigabe ab). Mittwoch: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 138 (ab ca. 04.01.). Hinweis: add_repo-Tool nicht vorhanden, Repo war bereits geklont.
 
 Hinweis 31.12.: Abfragefenster 31.12.-15.02.: 15 Beitraege, alle Slots Mo/Mi/Do/Fr bis Fr 22.01. belegt (Fr 01.01. mit Post belegt), Vorlauf 22 Tage, keine Entwuerfe in der Vergangenheit, nichts neu gebaut. Reel Do 31.12. 18:00 und alle Beitraege bis 22.01. draft:false/autoPublish:true. Einziger Entwurf: Satz-Karussell Do 31.12. 10:00 (draft:true) laeuft ohne Freigabe heute ab. Donnerstag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 138 (ab ca. 04.01.).
+
+Hinweis 01.01.2027: Abfragefenster 01.01.-22.01.: 13 Beitraege (10 Karussells, 3 Reels), alle Slots Mo/Mi/Do/Fr belegt, Vorlauf 21 Tage, keine Entwuerfe, alle draft:false/autoPublish:true, je Medium Alt-Text, 7-8 Hashtags. Nichts neu gebaut, keine Aenderungen noetig. Heute 10:00 Jahresende-Karussell. Freitag: keine Analytics. Naechster Bedarf: Mo 25.01. Karussell, Mi 27.01. Karussell, Do 28.01. Reel, Offset 138 (ab ca. 04.01.).
